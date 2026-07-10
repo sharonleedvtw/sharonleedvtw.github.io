@@ -37,7 +37,7 @@
       "name": "寰宇新聞台灣台"
     },
     {
-      "url": "https://www.youtube.com/live/QsGswQvRmtU?si=kzTxYJ1JE0dquA-R",
+      "url": "https://www.youtube.com/live/yeYC0mbSIOo?si=QFPnRr4S45WbkiFV",
       "name": "三立新聞"
     },
     {
