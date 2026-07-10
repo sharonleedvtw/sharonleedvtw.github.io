@@ -5,7 +5,7 @@
       "name": "TVBS新聞"
     },
     {
-      "url": "https://www.youtube.com/live/sNtCBxP-8LY?si=VKSbR_cDTMYN3x4M",
+      "url": "https://www.youtube.com/live/9iRAqBMakXY?si=3rL7YM5YuZZOaUtP",
       "name": "台視新聞"
     },
     {
