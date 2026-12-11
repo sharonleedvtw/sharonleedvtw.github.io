@@ -54,7 +54,7 @@
       "name": "東森財經"
     },
     {
-      "url": "https://www.youtube.com/live/quwqlazU-c8?si=N88AyqTikIaAjLd8",
+      "url": "https://www.youtube.com/live/hg4nYb3jE9A?si=H_ftPiqtpudb1G9a",
       "name": "公視新聞"
     },
     {
