@@ -110,8 +110,8 @@
       "name": "Rolling Cam around the World"
     },
     {
-      "url": "https://www.youtube.com/live/_BMi3usEwi8?si=-EpbJQYw-ySS4wki",
-      "name": "Ocean Ambience"
+      "url": "https://www.youtube.com/live/bi1kFlMSZr4?si=0GC7xKlQCV9fRNDn",
+      "name": "全球地震監測"
     },
     {
       "url": "https://www.youtube.com/live/EvsLqQS_80E?si=O05zVu5mmFPFP6LX",
