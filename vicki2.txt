@@ -78,7 +78,7 @@
       "name": "公視台語台"
     },
     {
-      "url": "https://www.youtube.com/live/iKXmK_l2EeA?si=jlmwTaassLdU_zkt",
+      "url": "https://www..com/live/iKXmK_l2EeA?si=jlmwTaassLdU_zkt",
       "name": "綜藝玩很大"
     },
     {
@@ -100,10 +100,6 @@
     {
       "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
       "name": "Rolling Cam around the World"
-    },
-    {
-      "url": "https://www.youtube.com/live/Mng9pF5isNQ?si=4Y6GzgWcS-Cf8o4t",
-      "name": "Xmas a"
     }
 ]
 }
