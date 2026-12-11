@@ -78,12 +78,12 @@
       "name": "公視台語台"
     },
     {
-      "url": "https://www..com/live/iKXmK_l2EeA?si=jlmwTaassLdU_zkt",
+      "url": "https://www.youtube.com/live/iKXmK_l2EeA?si=xu1VFoST-S51KqrI",
       "name": "綜藝玩很大"
     },
     {
-      "url": "https://www.youtube.com/live/ugITTKMWN1o?si=cJ50dmvurvSBj78C",
-      "name": "水母"
+      "url": "https://www.youtube.com/live/xCLTpcx9aO8?si=RPNcV75flB7Fu4CY",
+      "name": "海底世界"
     },
     {
       "url": "https://www.youtube.com/live/BnhMfZzxWzg?si=tUho3WdnC3svbnGK",
