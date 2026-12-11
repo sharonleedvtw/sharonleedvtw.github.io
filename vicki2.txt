@@ -90,7 +90,7 @@
       "name": "台灣風景"
     },
     {
-      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
+      "url": "https://www.youtube.com/live/d2Kw2OgvezI?si=8WpbLJh0lEZrbzhF",
       "name": "秋季風景"
     },
     {
