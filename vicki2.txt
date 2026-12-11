@@ -76,30 +76,6 @@
     {
       "url": "https://www.youtube.com/live/6KlRR_DGhmI?si=NaY-LDVjW3pQlsuK",
       "name": "公視台語台"
-    },
-    {
-      "url": "https://www..com/live/iKXmK_l2EeA?si=jlmwTaassLdU_zkt",
-      "name": "綜藝玩很大"
-    },
-    {
-      "url": "https://www.youtube.com/live/ugITTKMWN1o?si=cJ50dmvurvSBj78C",
-      "name": "水母"
-    },
-    {
-      "url": https://www.youtube.com/live/BnhMfZzxWzg?si=tUho3WdnC3svbnGK",
-      "name": "台灣風景"
-    },
-    {
-      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
-      "name": "秋季風景"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
-      "name": "大愛一臺"
-    },
-    {
-      "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
-      "name": "Rolling Cam around the World"
     }
 ]
 }
