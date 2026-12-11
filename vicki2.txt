@@ -1,0 +1,101 @@
+{
+  "channelList": [
+    {
+      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
+      "name": "TVBS新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/9iRAqBMakXY?si=3rL7YM5YuZZOaUtP",
+      "name": "台視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ylYJSBUgaMA",
+      "name": "民視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/c/twctvnews/live",
+      "name": "中視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/vr3XyVCR4T0",
+      "name": "中天新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
+      "name": "東森新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wM0g8EoUZ_E",
+      "name": "華視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6IquAgfvYmc",
+      "name": "寰宇新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=w87VGpgd90U",
+      "name": "寰宇新聞台灣台"
+    },
+    {
+      "url": "https://www.youtube.com/live/yeYC0mbSIOo?si=QFPnRr4S45WbkiFV",
+      "name": "三立新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
+      "name": "鏡新聞"
+    },
+    {
+      "url": "https://aka03p.akamaized.net/litv/fet001.smil/playlist.m3u8",
+      "name": "非凡新聞",
+      "header": "Referer: https://fetfriday.svc.litv.tv/"
+    },
+    {
+      "url": "https://www.youtube.com/user/57ETFN/live",
+      "name": "東森財經"
+    },
+    {
+      "url": "https://www.youtube.com/live/hg4nYb3jE9A?si=H_ftPiqtpudb1G9a",
+      "name": "公視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xLqt2p6Dowo",
+      "name": "非凡商業"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uDqQo8a7Xmk",
+      "name": "台視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv040",
+      "name": "中視"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
+      "name": "公視"
+    },
+    {
+      "url": "https://www.youtube.com/live/6KlRR_DGhmI?si=NaY-LDVjW3pQlsuK",
+      "name": "公視台語台"
+    },
+    {
+      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
+      "name": "秋季風景"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
+      "name": "大愛一臺"
+    },
+    {
+      "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
+      "name": "Rolling Cam around the World"
+    },
+    {
+      "url": "https://www.youtube.com/live/Mng9pF5isNQ?si=4Y6GzgWcS-Cf8o4t",
+      "name": "Xmas 1"
+    },
+    {
+      "url": "https://www.youtube.com/live/19xC6CWOTko?si=ItyQMVQYUq707ssM",
+      "name": "Xmas 2"
+    },
+]
+}
