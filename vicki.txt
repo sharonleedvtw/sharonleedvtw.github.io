@@ -98,8 +98,8 @@
       "name": "CNBC"
     },
     {
-      "url": "https://www.youtube.com/watch?v=iEpJwprxDdk",
-      "name": "Bloomberg Business News"
+      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
+      "name": "秋季風景"
     },
     {
       "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
