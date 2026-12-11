@@ -126,7 +126,7 @@
       "name": "Xmas 1"
     },
     {
-      "url": "https://www.youtube.com/live/19xC6CWOTko?si=ItyQMVQYUq707ssM",
+      "url": "https://www.youtube.com/live/Mng9pF5isNQ?si=r2bOSrsrlXVk4RHA",
       "name": "Xmas 2"
     },
     {
