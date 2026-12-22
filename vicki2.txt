@@ -45,8 +45,8 @@
       "name": "鏡新聞"
     },
     {
-      "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
-      "name": "鏡新聞"
+      "url": "https://www.youtube.com/live/X-HTZdV960U?si=BKgFbKlaRcaNzwsH",
+      "name": "CCTV亞洲"
     },
     {
       "url": "https://aka03p.akamaized.net/litv/fet001.smil/playlist.m3u8",
