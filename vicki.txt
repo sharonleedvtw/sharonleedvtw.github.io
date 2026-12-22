@@ -74,6 +74,10 @@
       "name": "中視"
     },
     {
+      "url": "https://www.youtube.com/live/cimbpAZUjzw?si=W-HaKWVEEegw2ssA",
+      "name": "東森綜合2台"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
       "name": "公視"
     },
