@@ -45,6 +45,10 @@
       "name": "鏡新聞"
     },
     {
+      "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
+      "name": "鏡新聞"
+    },
+    {
       "url": "https://aka03p.akamaized.net/litv/fet001.smil/playlist.m3u8",
       "name": "非凡新聞",
       "header": "Referer: https://fetfriday.svc.litv.tv/"
@@ -108,6 +112,10 @@
     {
       "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
       "name": "Rolling Cam around the World"
+    },
+    {
+      "url": "https://www.youtube.com/live/KyT4qSK8lJo?si=o5pbPMZsu14lL1-b",
+      "name": "台灣地震速報"
     }
 ]
 }
