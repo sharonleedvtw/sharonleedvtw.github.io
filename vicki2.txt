@@ -78,6 +78,10 @@
       "name": "東森綜合2台"
     },
     {
+      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv068",
+      "name": "TVBS42"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
       "name": "公視"
     },
