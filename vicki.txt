@@ -1,7 +1,7 @@
 {
   "channelList": [
     {
-      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
+      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv072",
       "name": "TVBS新聞"
     },
     {
@@ -37,7 +37,7 @@
       "name": "寰宇新聞台灣台"
     },
     {
-      "url": "https://www.youtube.com/live/yeYC0mbSIOo?si=QFPnRr4S45WbkiFV",
+      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089",
       "name": "三立新聞"
     },
     {
@@ -74,8 +74,104 @@
       "name": "中視"
     },
     {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv041",
+      "name": "華視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv047",
+      "name": "靖天日本台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv004",
+      "name": "民視綜藝台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv062",
+      "name": "靖天育樂台"
+    },
+    {
       "url": "https://www.youtube.com/live/cimbpAZUjzw?si=W-HaKWVEEegw2ssA",
       "name": "東森綜合2台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv07",
+      "name": "民視旅遊台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv068",
+      "name": "TVBS歡樂"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv058",
+      "name": "靖天戲劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv045",
+      "name": "靖洋戲劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv09",
+      "name": "民視影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv049",
+      "name": "采昌影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv034",
+      "name": "八大精彩台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv076",
+      "name": "亞洲旅遊台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
+      "name": "龍華經典台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
+      "name": "龍華偶像台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
+      "name": "龍華日韓台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-live201",
+      "name": "車迷TV"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-live26",
+      "name": "歷史頻道"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv09",
+      "name": "民視影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv049",
+      "name": "采昌影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv034",
+      "name": "八大精彩台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv076",
+      "name": "亞洲旅遊台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
+      "name": "龍華經典台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
+      "name": "龍華偶像台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
+      "name": "龍華日韓台"
     },
     {
       "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
