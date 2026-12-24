@@ -126,15 +126,15 @@
       "name": "亞洲旅遊台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
-      "name": "龍華經典台"
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang22",
+      "name": "龍華戲劇台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang12",
       "name": "龍華偶像台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang11",
       "name": "龍華日韓台"
     },
     {
@@ -146,32 +146,28 @@
       "name": "歷史頻道"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-ftv09",
-      "name": "民視影劇台"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-live031",
+      "name": "電影原聲台CMusic"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv049",
-      "name": "采昌影劇台"
+      "url": "https://www.ofiii.com/channel/watch/ofiii96",
+      "name": "饕客揪愛吃"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv034",
-      "name": "八大精彩台"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv083",
+      "name": "Mezzo Live HD"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv076",
-      "name": "亞洲旅遊台"
+      "url": "https://www.ofiii.com/channel/watch/ofiii32",
+      "name": "東森娛樂台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
-      "name": "龍華經典台"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv084",
+      "name": "國會頻道1"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
-      "name": "龍華偶像台"
-    },
-    {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
-      "name": "龍華日韓台"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv085",
+      "name": “國會頻道2"
     },
     {
       "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
