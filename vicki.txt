@@ -1,7 +1,7 @@
 {
   "channelList": [
     {
-      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv072",
+      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
       "name": "TVBS新聞"
     },
     {
