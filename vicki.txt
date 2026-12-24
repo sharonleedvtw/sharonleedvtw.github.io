@@ -138,28 +138,28 @@
       "name": "龍華日韓台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-live201",
-      "name": "車迷TV"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv070",
+      "name": "INULTRA"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-live26",
-      "name": "歷史頻道"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv110",
+      "name": "Pet Club TV"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-live031",
-      "name": "電影原聲台CMusic"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv016",
+      "name": "韓國娛樂台 KMTV"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/ofiii96",
-      "name": "饕客揪愛吃"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv059",
+      "name": "CLASSICA 古典樂"
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv083",
       "name": "Mezzo Live HD"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/ofiii32",
-      "name": "東森娛樂台"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv082",
+      "name": "TRACE Urban"
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv084",
