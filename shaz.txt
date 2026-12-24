@@ -1,0 +1,241 @@
+{
+  "channelList": [
+    {
+      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
+      "name": "TVBS新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/9iRAqBMakXY?si=3rL7YM5YuZZOaUtP",
+      "name": "台視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ylYJSBUgaMA",
+      "name": "民視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/c/twctvnews/live",
+      "name": "中視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/vr3XyVCR4T0",
+      "name": "中天新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
+      "name": "東森新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wM0g8EoUZ_E",
+      "name": "華視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6IquAgfvYmc",
+      "name": "寰宇新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=w87VGpgd90U",
+      "name": "寰宇新聞台灣台"
+    },
+    {
+      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089",
+      "name": "三立新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5n0y6b0Q25o",
+      "name": "鏡新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/fMbq8IaIDxk?si=xElgPWfpZQYjZaxH",
+      "name": "CCTV美洲"
+    },
+    {
+      "url": "https://aka03p.akamaized.net/litv/fet001.smil/playlist.m3u8",
+      "name": "非凡新聞",
+      "header": "Referer: https://fetfriday.svc.litv.tv/"
+    },
+    {
+      "url": "https://www.youtube.com/user/57ETFN/live",
+      "name": "東森財經"
+    },
+    {
+      "url": "https://www.youtube.com/live/hg4nYb3jE9A?si=H_ftPiqtpudb1G9a",
+      "name": "公視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xLqt2p6Dowo",
+      "name": "非凡商業"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uDqQo8a7Xmk",
+      "name": "台視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv040",
+      "name": "中視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv041",
+      "name": "華視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv047",
+      "name": "靖天日本台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv004",
+      "name": "民視綜藝台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv062",
+      "name": "靖天育樂台"
+    },
+    {
+      "url": "https://www.youtube.com/live/cimbpAZUjzw?si=W-HaKWVEEegw2ssA",
+      "name": "東森綜合2台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv07",
+      "name": "民視旅遊台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv068",
+      "name": "TVBS歡樂"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv058",
+      "name": "靖天戲劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv045",
+      "name": "靖洋戲劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv09",
+      "name": "民視影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv049",
+      "name": "采昌影劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv034",
+      "name": "八大精彩台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv076",
+      "name": "亞洲旅遊台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang22",
+      "name": "龍華戲劇台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang12",
+      "name": "龍華偶像台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang11",
+      "name": "龍華日韓台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv070",
+      "name": "INULTRA"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv110",
+      "name": "Pet Club TV"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv016",
+      "name": "韓國娛樂台 KMTV"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv059",
+      "name": "CLASSICA 古典樂"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv083",
+      "name": "Mezzo Live HD"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv082",
+      "name": "TRACE Urban"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv084",
+      "name": "國會頻道1"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv085",
+      "name": “國會頻道2"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
+      "name": "公視"
+    },
+    {
+      "url": "https://www.youtube.com/live/5H0bJf3gcH8?si=dFD5iM42OZNbxFN0",
+      "name": "大陸尋奇"
+    },
+    {
+      "url": "https://www.youtube.com/live/6KlRR_DGhmI?si=NaY-LDVjW3pQlsuK",
+      "name": "公視台語台"
+    },
+    {
+      "url": "https://www.youtube.com/live/Bhp_V7H5QoY?si=Xzsra08_Po25UGN-",
+      "name": "新唐人"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vOTiJkg1voo",
+      "name": "ABC"
+    },
+    {
+      "url": "https://www.youtube.com/live/C96oohpWBGw?si=XqhSGjLwN8v5Kojt",
+      "name": "Fox"
+    },
+    {
+      "url": "https://www.youtube.com/live/gCNeDWCI0vo?si=pgdWjpgKs0rO3jaX",
+      "name": "半島電視新聞"
+    },
+    {
+      "url": "https://www.youtube.com/live/1_Ih0JYmkjI?si=Nvq8hOhhvOrpOweF",
+      "name": "CNBC"
+    },
+    {
+      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
+      "name": "秋季風景"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
+      "name": "大愛一臺"
+    },
+    {
+      "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
+      "name": "Rolling Cam around the World"
+    },
+    {
+      "url": "https://www.youtube.com/live/bi1kFlMSZr4?si=0GC7xKlQCV9fRNDn",
+      "name": "全球地震監測"
+    },
+    {
+      "url": "https://www.youtube.com/live/EvsLqQS_80E?si=O05zVu5mmFPFP6LX",
+      "name": "Forest Corner"
+    },
+    {
+      "url": "https://www.youtube.com/live/QrUisSNNwrA?si=U4gDGYek53ARN9n0",
+      "name": "國際太空站"
+    },
+    {
+      "url": "https://www.youtube.com/live/P_lkb0VTV4s?si=ChINIgshfYc3VhFK",
+      "name": "Xmas 1"
+    },
+    {
+      "url": "https://www.youtube.com/live/Mng9pF5isNQ?si=r2bOSrsrlXVk4RHA",
+      "name": "Xmas 2"
+    },
+    {
+      "url": "https://www.youtube.com/live/zY-ep8L9KGQ?si=Ieyykf3tyjJ2Nrbb",
+      "name": "NASA Live"
+    }
+]
+}
