@@ -126,6 +126,18 @@
       "name": "亞洲旅遊台"
     },
     {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
+      "name": "龍華經典台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
+      "name": "龍華偶像台"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
+      "name": "龍華日韓台"
+    },    
+    {
       "url": "https://www.youtube.com/watch?v=C6gYqSHLRw4",
       "name": "公視"
     },
