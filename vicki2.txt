@@ -94,8 +94,8 @@
       "name": "東森綜合2台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/media-live073",
-      "name": "TVBS"
+      "url": "https://www.ofiii.com/channel/watch/litv-ftv07",
+      "name": "民視旅遊台"
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv068",
