@@ -1,7 +1,7 @@
 {
   "channelList": [
     {
-      "url": "https://www.youtube.com/watch?v=m_dhMSvUCIc",
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv072",
       "name": "TVBS新聞"
     },
     {
@@ -37,7 +37,7 @@
       "name": "寰宇新聞台灣台"
     },
     {
-      "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live089",
+      "url": "https://www.youtube.com/live/yeYC0mbSIOo?si=-5T6dk5mqMuBhVbp",
       "name": "三立新聞"
     },
     {
