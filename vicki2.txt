@@ -126,15 +126,15 @@
       "name": "亞洲旅遊台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn21",
-      "name": "龍華經典台"
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang22",
+      "name": "龍華戲劇台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn12",
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang12",
       "name": "龍華偶像台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/litv-longturn11",
+      "url": "https://www.ofiii.com/channel/watch/litv-xinchuang11",
       "name": "龍華日韓台"
     },    
     {
