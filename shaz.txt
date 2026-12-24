@@ -238,7 +238,7 @@
       "name": "Xmas 2"
     },
     {
-      "url": "https://www.youtube.com/live/zY-ep8L9KGQ?si=Ieyykf3tyjJ2Nrbb",
+      "url": "https://www.youtube.com/live/tj4knR4r1UU?si=V0bI7h6wieJNxBS_",
       "name": "NASA Live"
     }
 ]
