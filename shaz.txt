@@ -21,7 +21,7 @@
       "name": "中天新聞"
     },
     {
-      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk",
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv158",
       "name": "東森新聞"
     },
     {
