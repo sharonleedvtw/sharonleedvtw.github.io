@@ -158,7 +158,7 @@
       "name": "公視台語台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv050",
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv103",
       "name": "東森購物一台"
     },
     {
@@ -218,10 +218,6 @@
       "name": "CNBC"
     },
     {
-      "url": "https://www.youtube.com/live/vct8jdMv0HU?si=oZJfIFp0pRZRuszF",
-      "name": "秋季風景"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
       "name": "大愛一臺"
     },
@@ -240,14 +236,6 @@
     {
       "url": "https://www.youtube.com/live/QrUisSNNwrA?si=U4gDGYek53ARN9n0",
       "name": "國際太空站"
-    },
-    {
-      "url": "https://www.youtube.com/live/P_lkb0VTV4s?si=ChINIgshfYc3VhFK",
-      "name": "Xmas 1"
-    },
-    {
-      "url": "https://www.youtube.com/live/Mng9pF5isNQ?si=r2bOSrsrlXVk4RHA",
-      "name": "Xmas 2"
     },
     {
       "url": "https://www.youtube.com/live/tj4knR4r1UU?si=V0bI7h6wieJNxBS_",
