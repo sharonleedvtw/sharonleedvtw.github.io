@@ -1,11 +1,11 @@
 {
   "channelList": [
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv073",
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv072",
       "name": "TVBS新聞"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv045",
+      "url": "https://www.youtube.com/live/9iRAqBMakXY?si=3rL7YM5YuZZOaUtP",
       "name": "台視新聞"
     },
     {
@@ -37,7 +37,7 @@
       "name": "寰宇新聞台灣台"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv89",
+      "url": "https://www.ofiii.com/channel/watch/setnews",
       "name": "三立新聞"
     },
     {
@@ -76,6 +76,14 @@
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv041",
       "name": "華視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv002",
+      "name": "民視"
+    },
+    {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv073",
+      "name": "TVBS"
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv047",
