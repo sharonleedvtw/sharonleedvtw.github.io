@@ -162,6 +162,10 @@
       "name": "東森購物一台"
     },
     {
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv016",
+      "name": "韓國娛樂台 KMTV"
+    },
+    {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv064",
       "name": "幸福空間居家台"
     },
@@ -174,8 +178,8 @@
       "name": "Pet Club TV"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv016",
-      "name": "韓國娛樂台 KMTV"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv013",
+      "name": "視納華仁紀實頻道"
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv059",
@@ -195,7 +199,7 @@
     },
     {
       "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv085",
-      "name": “國會頻道2"
+      "name": "國會頻道2"
     },
     {
       "url": "https://www.youtube.com/live/Bhp_V7H5QoY?si=Xzsra08_Po25UGN-",
