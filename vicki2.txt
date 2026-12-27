@@ -17,7 +17,7 @@
       "name": "中視新聞"
     },
     {
-      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv045",
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv009",
       "name": "中天新聞"
     },
     {
@@ -158,24 +158,8 @@
       "name": "公視台語台"
     },
     {
-      "url": "https://www.youtube.com/live/iKXmK_l2EeA?si=xu1VFoST-S51KqrI",
-      "name": "綜藝玩很大"
-    },
-    {
-      "url": "https://www.youtube.com/live/xCLTpcx9aO8?si=RPNcV75flB7Fu4CY",
-      "name": "海底世界"
-    },
-    {
-      "url": "https://www.youtube.com/live/BnhMfZzxWzg?si=tUho3WdnC3svbnGK",
-      "name": "台灣風景"
-    },
-    {
-      "url": "https://www.youtube.com/live/d2Kw2OgvezI?si=8WpbLJh0lEZrbzhF",
-      "name": "秋季風景"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=oV_i3Hsl_zg",
-      "name": "大愛一臺"
+      "url": "https://www.ofiii.com/channel/watch/4gtv-4gtv050",
+      "name": "東森購物一台"
     },
     {
       "url": "https://www.youtube.com/live/i10aOLMK76k?si=oRoyejaA7w_2Pe0v",
