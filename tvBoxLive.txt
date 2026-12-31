@@ -1,10 +1,10 @@
 Main,#genre#
-NBA TV1,http://170.yfvodcdn.com:19980/live/nbaTV2/hls.m3u8
-NHK WORLD,http://61.221.215.25:8800/hls/51/index.m3u8
-NHK WORLDP,https://cdn.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
-NHK,http://114.34.191.36:8552/.m3u8
-NHK1,http://iptv.tvfix.org/hls/nhkg.m3u8
-NHK2,https://stream01.willfonk.com/live_playlist.m3u8?cid=BS292&r=FHD&ccode=JP&m=d0:20:20:04:35:cc&t=0d6938cb3dcf4b79848bc1753a59daf1
-NHK3,http://vthanh.utako.moe/2/index.m3u8
-NHK4,http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
-NHK5,https://cdn.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
+
+緯來日本,http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
+緯來體育,http://50.7.38.210:8072/videolandsport/playlist.m3u8
+探索頻道,http://50.7.234.10:8278/discoveryhd_twn/playlist.m3u8?tid=ME6E2405719624057196&ct=19225&tsum=57a7c421c65e00c1b8f68f67c30141dc
+FoodNetwork,https://live.catvod.com/live.php?id=Foodnetwork
+Luxe,http://62.210.89.250:24696/?id=927778e88c790842
+EyeTV,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
+HBO,http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=af9f63e3ce17d907fc75fc549b2b88c4&st2=1607359673&ss=fb6fb6091c683a55e8a064f9ba1f0a8c
+NHK,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
