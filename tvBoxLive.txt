@@ -2,7 +2,7 @@ Main,#genre#
 
 緯來日本,http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
 緯來體育,http://50.7.38.210:8072/videolandsport/playlist.m3u8
-探索頻道,http://50.7.234.10:8278/discoveryhd_twn/playlist.m3u8?tid=ME6E2405719624057196&ct=19225&tsum=57a7c421c65e00c1b8f68f67c30141dc
+探索頻道,http://62.210.89.250:24696/?id=5e3115d5c621ec1a
 FoodNetwork,https://live.catvod.com/live.php?id=Foodnetwork
 Luxe,http://62.210.89.250:24696/?id=927778e88c790842
 EyeTV,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
