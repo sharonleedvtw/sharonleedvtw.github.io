@@ -7,5 +7,5 @@ DMAX,http://50.7.38.210:8072/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335
 BBCEarth,http://167.88.62.43:64010/0.ts
 NATGeo野生,https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8
 EyeTV,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
-HBO,http://gg.gg/HaNoiIPTV-HBO_HD
+HBO,http://31.43.191.125:8080/restream/restream/34571
 NHK,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
