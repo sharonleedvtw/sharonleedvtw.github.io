@@ -4,7 +4,7 @@ Main,#genre#
 緯來體育,http://8.138.7.223/【公众号：榴芒电视】/wlty.m3u8
 DMAX,http://50.7.38.210:8072/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
 探索頻道亞洲,http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=m42a2d91d6f2413622196&ct=17874&tsum=3653c4c61f0a0443dbb256dc465b4715
-BBCEarth,http://167.88.62.43:64010/0.ts
+BBCEarth,https://cdn5.glebul.com/hls/food-network-hd/index.m3u8?e=1798787596&hash=e9QJT56aEcaCBG5RX_MInQ
 NATGeo野生,https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8
 EyeTV,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
 HBO,http://31.43.191.125:8080/restream/restream/34571
