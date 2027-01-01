@@ -7,10 +7,10 @@ Main,#genre#
 纬来体育4,https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
 纬来体育5,https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8
 纬来体育6,http://s1.an94tv.cfd/aktv2/CH-0/AKTV.m3u8
-纬来体育7,https://hls-gateway.vpstv.net/streams/477026.m3u8
+歷史頻道,http://212.5.144.156:8080/history/index.m3u8
 DMAX,http://50.7.38.210:8072/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
 探索頻道亞洲,http://50.7.38.210:8072/discoverytwn_twn/playlist.m3u8?tid=m42a2d91d6f2413622196&ct=17874&tsum=3653c4c61f0a0443dbb256dc465b4715
-BBCEarth,http://23.237.104.106:8080/USA_COOKING/index.m3u8
+Cooking,http://23.237.104.106:8080/USA_COOKING/index.m3u8
 FoodNetwork,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 EyeTV,http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&ct=17874&tsum=7c060d25738e52e57372f408b9ccd0bc
 HBO,http://31.43.191.125:8080/restream/restream/34571
