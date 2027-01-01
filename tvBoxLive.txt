@@ -5,7 +5,7 @@ Main,#genre#
 纬来体育2,https://smart.pendy.dpdns.org/Smart.php?id=videolandsport
 纬来体育3,https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
 纬来体育4,https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
-纬来体育5,https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8
+NatGeoWild,http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 NatGeo,http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 歷史頻道,http://212.5.144.156:8080/history/index.m3u8
 DMAX,http://50.7.38.210:8072/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
