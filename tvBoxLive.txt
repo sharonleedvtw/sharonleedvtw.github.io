@@ -1,7 +1,7 @@
 Main,#genre#
 
 緯來日本,http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
-纬来体育,http://sg.jjg.ccwu.cc/stream/live1011.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+纬来体育,http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 HGTV,https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 HGTV居家,https://hami.gxdx.org/hami/1901.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 TLC,https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8
